@@ -1,0 +1,7 @@
+# Copy this file to src/main/resources/db.properties and replace CHANGE_ME
+# with the restricted application database password.
+# Never commit db.properties or use the MySQL root account.
+
+db.url=jdbc:mysql://127.0.0.1:3306/campuscare_db
+db.username=campuscare_app
+db.password=CHANGE_ME

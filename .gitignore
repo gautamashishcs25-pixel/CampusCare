@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+
+# macOS system files
+.DS_Store
+
+# Database configuration and local credentials
+src/main/resources/db.properties
+.env
+.env.*
+*.credentials
+*.secret
+*.pem
+*.key
+
+# Keep configuration templates tracked
+!src/main/resources/db.properties.example
